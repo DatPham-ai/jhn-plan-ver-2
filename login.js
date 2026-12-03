@@ -40,6 +40,11 @@ form.addEventListener('submit', async (event) => {
     if (!response.ok) throw new Error('download-failed');
     const payload = await response.json();
     if (payload.version !== 1 || payload.kdf !== 'PBKDF2-SHA256' || payload.cipher !== 'AES-256-GCM') throw new Error('invalid-payload');
+    // `iterations` den tu tep tai ve. Khong chan thi mot tep bi sua co the dat
+    // so vong rat lon (treo trinh duyet) hoac rat nho (ha suc manh KDF).
+    if (!Number.isInteger(payload.iterations) || payload.iterations < 200_000 || payload.iterations > 2_000_000) {
+      throw new Error('invalid-payload');
+    }
     const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
     const key = await crypto.subtle.deriveKey(
       { name: 'PBKDF2', salt: decodeBase64(payload.salt), iterations: payload.iterations, hash: 'SHA-256' },

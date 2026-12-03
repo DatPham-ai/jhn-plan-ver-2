@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex, nofollow, noarchive">
+  <!-- Trang nay giai ma noi dung rieng ngay trong tab. CSP chan moi nguon ngoai,
+       nen mot the <script> lot vao plan sau nay cung khong goi ra duoc ben ngoai.
+       `style-src unsafe-inline` la bat buoc: plan dung <style> noi tuyen.
+       `frame-ancestors` khong dat duoc qua <meta> (chi qua HTTP header, ma GitHub
+       Pages khong cho dat) nen khong khai o day. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>JHN Plan | Truy cập</title>
   <link rel="stylesheet" href="login.css">
   <script src="login.js" defer></script>
