@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>JHN Plan | Truy cập</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="shell" aria-labelledby="page-title">
+      <div class="intro">
+        <div class="brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>JHN <strong>Plan</strong></span></div>
+        <div class="intro-copy">
+          <span class="rule" aria-hidden="true"></span>
+          <h1 id="page-title">Kế hoạch dự án,<br>trong một nơi.</h1>
+          <p>Bản kế hoạch dành cho người được chia sẻ quyền xem.</p>
+        </div>
+        <p class="intro-foot">Admin &amp; Agency portals</p>
+      </div>
+      <div class="access">
+        <div class="access-inner">
+          <span class="lock-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg></span>
+          <h2>Mở kế hoạch</h2>
+          <p class="hint">Nhập mật khẩu đã được chia sẻ để xem nội dung.</p>
+          <form id="unlock-form" novalidate>
+            <label for="password">Mật khẩu</label>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" autocomplete="current-password" required spellcheck="false" aria-describedby="status">
+              <button id="toggle-password" class="toggle" type="button" aria-label="Hiện mật khẩu" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.7-6 10-6 10 6 10 6-3.7 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+            </div>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+            <button id="unlock-button" class="submit" type="submit">Xem kế hoạch <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="privacy">Mật khẩu được kiểm tra trong trình duyệt của bạn và không gửi lên máy chủ.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

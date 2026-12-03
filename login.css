@@ -1,0 +1,42 @@
+:root{color-scheme:light;--navy:#202d58;--purple:#5143a7;--ink:#17213a;--muted:#65718a;--line:#dce2ec;--white:#fff;--page:#f2f4f9}
+*{box-sizing:border-box}
+html{min-height:100%;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;min-width:320px;background:var(--page);color:var(--ink)}
+button,input{font:inherit}
+.page{min-height:100svh;display:grid;place-items:center;padding:clamp(16px,4vw,48px)}
+.shell{width:min(100%,1000px);min-height:560px;display:grid;grid-template-columns:1fr 1fr;border:1px solid #dce1ec;border-radius:24px;overflow:hidden;background:var(--white);box-shadow:0 24px 70px #202d5814}
+.intro{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(30px,4vw,52px);color:var(--white);background:linear-gradient(145deg,#202d58 0%,#302e73 66%,#5143a7 100%);overflow:hidden}
+.intro::after{content:"";position:absolute;width:370px;height:370px;right:-212px;bottom:-180px;border:1px solid #ffffff3d;border-radius:50%;box-shadow:0 0 0 53px #ffffff0c,0 0 0 106px #ffffff08;pointer-events:none}
+.brand{position:relative;z-index:1;display:flex;align-items:center;gap:13px;font-size:16px;font-weight:550;letter-spacing:.01em}
+.brand strong{font-weight:750}
+.brand-mark{width:29px;height:29px;border:2px solid currentColor;border-radius:8px;display:grid;place-items:center;transform:rotate(-12deg)}
+.brand-mark span{position:absolute;width:14px;height:2px;background:currentColor;border-radius:2px;transform:rotate(12deg)}
+.brand-mark span:first-child{translate:0 -5px}.brand-mark span:last-child{translate:0 5px}
+.intro-copy{position:relative;z-index:1;max-width:400px}
+.rule{display:block;width:46px;height:3px;border-radius:3px;background:#c6b48e;margin-bottom:25px}
+h1{font-size:clamp(31px,3.5vw,46px);line-height:1.14;letter-spacing:-.045em;margin:0 0 20px;font-weight:700}
+.intro-copy p{max-width:28ch;margin:0;color:#d9def2;font-size:16px;line-height:1.65}
+.intro-foot{position:relative;z-index:1;margin:0;color:#c6cbe6;font-size:12px;letter-spacing:.025em}
+.access{display:grid;place-items:center;padding:clamp(30px,5vw,72px)}
+.access-inner{width:100%;max-width:370px}
+.lock-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;color:var(--purple);background:#efedfa;margin-bottom:28px}
+.lock-icon svg{width:23px;height:23px}
+h2{margin:0;font-size:32px;line-height:1.15;letter-spacing:-.04em}
+.hint{margin:10px 0 34px;color:var(--muted);font-size:14px;line-height:1.6}
+label{display:block;margin-bottom:9px;font-size:13px;font-weight:650}
+.password-wrap{position:relative}
+input{display:block;width:100%;height:50px;padding:0 50px 0 15px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);outline:0;transition:border-color .15s,box-shadow .15s}
+input:hover{border-color:#aab3c6}
+input:focus-visible{border-color:var(--purple);box-shadow:0 0 0 3px #5143a72b}
+.toggle{position:absolute;top:0;right:0;display:grid;place-items:center;width:48px;height:50px;border:0;background:transparent;color:#65718a;cursor:pointer;border-radius:10px}
+.toggle:hover{color:var(--purple)}
+.toggle svg{width:20px;height:20px}
+.status{min-height:28px;margin:8px 0 9px;color:#b13645;font-size:13px;line-height:1.4}
+.status[data-kind="info"]{color:var(--muted)}
+.submit{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:50px;padding:0 18px;border:0;border-radius:10px;background:var(--purple);color:#fff;font-weight:650;cursor:pointer;transition:background .15s,transform .15s}
+.submit:hover{background:#403397}.submit:active{transform:translateY(1px)}.submit:disabled{opacity:.66;cursor:wait}
+.submit span{font-size:20px;font-weight:400}
+.privacy{max-width:34ch;margin:28px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+button:focus-visible{outline:3px solid #9c8be7;outline-offset:3px}
+@media(max-width:700px){.page{display:block;padding:0}.shell{min-height:100svh;display:flex;flex-direction:column;border:0;border-radius:0;box-shadow:none}.intro{min-height:260px;padding:28px}.intro-copy{margin:34px 0 15px}.intro-copy h1{font-size:30px;margin-bottom:10px}.intro-copy p{font-size:14px}.intro-foot{display:none}.access{flex:1;padding:35px 28px 50px;align-items:start}.lock-icon{margin-bottom:18px}.hint{margin-bottom:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
